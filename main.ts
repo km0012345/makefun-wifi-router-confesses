@@ -7,6 +7,9 @@
 // only adult in the house and enforces bedtime by dying during
 // the climax. Specific (movie-night binge), absurd (a router as
 // bedtime authority) and deadpan, inside the 280-character gate.
+// Revised from "I die during the climax" to "I blink red during
+// the climax": the red light is the confession's visual tell, and
+// it makes the router, not a generic gadget, the speaker.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const confession =
